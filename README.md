@@ -1,23 +1,64 @@
-# Febronia Marco
+<h1 align="center">Febronia Marco</h1>
 
-**2nd-year AI student | Robotics & ML | Kafrelsheikh University**
+<p align="center"><em>طالبة سنة تانية ذكاء اصطناعي. بعمل أدوات صغيرة لنفسي، ولما تطلع حاجة تنفع حد غيري بحطها هنا.</em></p>
 
-I study at the Faculty of Artificial Intelligence, Kafrelsheikh University. I like work where the result is visible: a model that classifies real traffic, a robot that moves, a page someone can actually use. Most of what I have built so far is coursework and small projects, and I am building a solid base in machine learning and robotics.
+<p align="center">
+  <a href="mailto:febroniamarco83@gmail.com">febroniamarco83@gmail.com</a> ·
+  <a href="tel:+201507050811">01507050811</a>
+</p>
 
-## Projects
+---
 
-- **[Network Attack Detection](https://github.com/Febronia404/machine-learning)**: machine learning course project on CIC-IDS2017 that classifies network flows as normal or attack. It compares Logistic Regression, Decision Tree and Random Forest, and serves the best model in a [Streamlit app](https://machine-learning-2qtbiafnqz2tn9tr7qxukp.streamlit.app).
-- **[Plant Safe](https://plant-safe.github.io/)**: educational web app for a pharmacy public-health activity on plant toxicity, with a library of toxic plants, their effects and safety notes, and a Q&A assistant.
-- **[wifi-object-sensing](https://github.com/Febronia404/wifi-object-sensing)**: detects whether a room is empty, someone is standing still, or someone is moving, using Wi-Fi CSI from two ESP32 boards and a Random Forest classifier.
+أغلب اللي هنا بدأ من مشكلة في يومي: حاجة بتاخد وقت أكتر من اللازم، أو حاجة كنت بنساها. بكتبها بنفسي، بسيطة على قدها، وبتفضل شغالة.
 
-## Robotics and hardware
+## شغلي
 
-Robot car with a robotic arm (top 16 in a robotics competition), line follower robot, maze-solving robot, and digital logic projects. PLAZA V2 robotics competition with team AURA, 2026.
+### RON
 
-## Skills
+<p>
+  <img src="https://raw.githubusercontent.com/Febronia404/ron-app/main/shots/01-home.png" width="260" alt="RON">
+</p>
 
-Python, C++, machine learning, problem solving · NumPy, pandas, scikit-learn · Git/GitHub, VS Code, Arduino IDE · microcontrollers, sensors and motors, basic electronics, digital logic
+تطبيق صغير على الموبايل بيلمّ المهام والامتحانات والمواد والمصاريف في مكان واحد، وبيشتغل من غير نت. صفحة HTML واحدة، من غير framework ومن غير build step، والبيانات كلها على التليفون نفسه. فيه دمية على الشاشة الرئيسية بتتنطط لما تدوسي عليها.
 
-## Contact
+[الكود](https://github.com/Febronia404/ron-app) · [شغّال هنا](https://febronia404.github.io/ron-app/)
 
-- LinkedIn: [febronia-marco](https://www.linkedin.com/in/febronia-marco-688961381)
+### RON Study Space
+
+<p>
+  <img src="https://raw.githubusercontent.com/Febronia404/ron-study-space/main/images/01-subjects.png" width="260" alt="RON Study Space">
+</p>
+
+موقع مذاكرة: تختاري المادة، تختاري المحاضرة أو السكشن، وتجاوبي سؤال ورا سؤال بالتصحيح على طول. طلّعت الأسئلة من سلايدات وشيتات وميدتيرمات كانت عندي PDF، وكل سؤال مكتوب جنبه هو جاي من فين.
+
+[الكود](https://github.com/Febronia404/ron-study-space)
+
+### Sun-side microbus
+
+<p>
+  <img src="https://raw.githubusercontent.com/Febronia404/sun-side-microbus/main/images/01-result.png" width="260" alt="Sun-side microbus">
+</p>
+
+صفحة صغيرة بتحسب ناحية الشمس فين على مدار اليوم، عشان تعرفي تقعدي في الناحية اللي مش شايفة شمس في الميكروباص. الحساب بيتم في المتصفح، ومفيش أي بيانات بتطلع من الجهاز.
+
+[الكود](https://github.com/Febronia404/sun-side-microbus) · [شغّال هنا](https://febronia404.github.io/sun-side-microbus/)
+
+### Weather app
+
+<p>
+  <img src="https://raw.githubusercontent.com/Febronia404/weather-app/main/docs/screenshot-success.png" width="230" alt="Weather app">
+</p>
+
+تطبيق طقس بـ C++ و Qt، بيجيب البيانات من Open-Meteo، وفيه لستة مدن وتوقعات خمس أيام. كتبت له اختبارات، و UML للكود في فولدر `docs`.
+
+[الكود](https://github.com/Febronia404/weather-app)
+
+## حاجات أقدم
+
+شغل من أيام الكورسات، مش كلها كاملة: [Network Attack Detection](https://github.com/Febronia404/machine-learning) بـ Python و scikit-learn، و [wifi-object-sensing](https://github.com/Febronia404/wifi-object-sensing).
+
+## بكلم نفسي بيها
+
+- **Python** أول لغة، ومعاها scikit-learn و pandas لما يكون فيه داتا.
+- **C++ و Qt** لما أحتاج حاجة على الديسكتوب.
+- **HTML و CSS و JavaScript** من غير framework، عشان أعرف كل سطر في الصفحة بيعمل إيه.
