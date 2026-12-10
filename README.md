@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="images/banner.png" alt="Febronia Marco">
+</p>
+
 Second-year AI student. I build small tools for myself, and when one turns out useful to someone else I put it here.
 
 Most of what's below started with a problem in my own day: something taking longer than it should, or something I kept forgetting. I write them myself, they stay small, and they keep working.
