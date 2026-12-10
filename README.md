@@ -6,31 +6,24 @@ Second-year AI student. I build small tools for myself, and when one turns out u
 
 Most of what's below started with a problem in my own day: something taking longer than it should, or something I kept forgetting. I write them myself, they stay small, and they keep working.
 
-```python
-febronia = {
-    "studying": "second year of AI",
-    "building": ["small web apps", "an offline phone app", "a desktop app in Qt"],
-    "working_in": ["Python", "C++ / Qt", "HTML, CSS, JavaScript"],
-    "rule": "if I use it every day, it was worth building",
-}
-```
-
 ## Projects
 
-| Project | What it is |
-|:--|:--|
-| **[RON](https://github.com/Febronia404/ron-app)** | A small offline phone app for tasks, exams and expenses. |
-| **[RON Study Space](https://github.com/Febronia404/ron-study-space)** | Practice questions for my college subjects, with the source of every question. |
-| **[Sun-side microbus](https://github.com/Febronia404/sun-side-microbus)** | A page that works out which side of the microbus is out of the sun. |
-| **[Weather app](https://github.com/Febronia404/weather-app)** | A Windows weather app in C++ and Qt. |
+| Project | What it is | Built with |
+|:--|:--|:--|
+| **[RON](https://github.com/Febronia404/ron-app)** | A small offline phone app for tasks, exams and expenses. | HTML, CSS, JavaScript |
+| **[RON Study Space](https://github.com/Febronia404/ron-study-space)** | Practice questions for my college subjects, with the source of every question. | HTML, CSS, JavaScript |
+| **[Sun-side microbus](https://github.com/Febronia404/sun-side-microbus)** | A page that works out which side of the microbus is out of the sun. | HTML, JavaScript, OpenStreetMap |
+| **[Weather app](https://github.com/Febronia404/weather-app)** | A Windows weather app in C++ and Qt. | C++ / Qt, Open-Meteo |
+| **[Network Attack Detection](https://github.com/Febronia404/machine-learning)** | A team project for my ML course: flags network flows from CIC-IDS2017 as normal or attack, comparing three models, with the best one served in a small app. | Python, scikit-learn, Streamlit |
+| **[Wi-Fi object sensing](https://github.com/Febronia404/wifi-object-sensing)** | ESP32 Wi-Fi sensing that tells an empty room from a person standing still or moving, tested in places it hadn't seen. | ESP32, Python, scikit-learn |
 
-Older course projects: [Network Attack Detection](https://github.com/Febronia404/machine-learning) and [wifi-object-sensing](https://github.com/Febronia404/wifi-object-sensing).
+## Skills
 
-## What I work in
+**Languages** — Python, C++, JavaScript, HTML and CSS.
 
-- **Python**, with scikit-learn and pandas when there's data involved.
-- **C++ and Qt** when I need something on the desktop.
-- **HTML, CSS and JavaScript** without a framework, so I know what every line on the page does.
+**Tools** — Git and GitHub, Qt, Arduino IDE, Jupyter, Streamlit.
+
+**Studying now** — second year of AI at Kafrelsheikh University: maths and data, and the ML course behind Network Attack Detection.
 
 ## Contact
 
