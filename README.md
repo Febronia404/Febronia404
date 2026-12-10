@@ -2,9 +2,18 @@
   <img src="images/banner.png" alt="Febronia Marco">
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/febronia-marco-688961381"><img src="https://img.shields.io/badge/LinkedIn-C14A72?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:febroniamarco83@gmail.com"><img src="https://img.shields.io/badge/Email-C14A72?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+</p>
+
 Second-year AI student at Kafr El-Sheikh University. I work on robotics and machine learning, and I build small web tools when something in my day needs one.
 
 The projects below are coursework, competition work and tools of my own. Where a project had a team, it says so.
+
+## Competition
+
+**Top 16** in the PLAZA V2 robotics competition, with team AURA, May 2026.
 
 ## Projects
 
@@ -18,14 +27,17 @@ The projects below are coursework, competition work and tools of my own. Where a
 
 ## Skills
 
-**Languages** — Python, C++, JavaScript, HTML and CSS.
+**Languages**  
+![Python](https://img.shields.io/badge/Python-7A2545?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C%2B%2B-7A2545?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-7A2545?style=flat-square&logo=javascript&logoColor=white) ![HTML & CSS](https://img.shields.io/badge/HTML_%26_CSS-7A2545?style=flat-square&logo=html5&logoColor=white)
 
-**Tools** — Git and GitHub, Qt, Arduino IDE, Jupyter, Streamlit.
+**Tools**  
+![Git](https://img.shields.io/badge/Git-1B0F14?style=flat-square&logo=git&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-1B0F14?style=flat-square&logo=qt&logoColor=white) ![Arduino](https://img.shields.io/badge/Arduino-1B0F14?style=flat-square&logo=arduino&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-1B0F14?style=flat-square&logo=jupyter&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-1B0F14?style=flat-square&logo=streamlit&logoColor=white)
 
-**Studying now** — second year of AI at Kafrelsheikh University: maths and data, and the ML course behind Network Attack Detection.
+**Hardware**  
+![ESP32](https://img.shields.io/badge/ESP32-C14A72?style=flat-square) ![Sensors](https://img.shields.io/badge/Sensors-C14A72?style=flat-square) ![Motor control](https://img.shields.io/badge/Motor_control-C14A72?style=flat-square)
 
 ## Contact
 
 - Email: [febroniamarco83@gmail.com](mailto:febroniamarco83@gmail.com)
 - Phone: [01507050811](tel:+201507050811)
-
+- LinkedIn: [febronia-marco-688961381](https://www.linkedin.com/in/febronia-marco-688961381)
