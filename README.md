@@ -2,16 +2,15 @@
   <img src="images/banner.png" alt="Febronia Marco">
 </p>
 
-Second-year AI student. I build small tools for myself, and when one turns out useful to someone else I put it here.
+Second-year AI student at Kafr El-Sheikh University. I work on robotics and machine learning, and I build small web tools when something in my day needs one.
 
-Most of what's below started with a problem in my own day: something taking longer than it should, or something I kept forgetting. I write them myself, they stay small, and they keep working.
+The projects below are coursework, competition work and tools of my own. Where a project had a team, it says so.
 
 ## Projects
 
 | Project | What it is | Built with |
 |:--|:--|:--|
 | **[RON](https://github.com/Febronia404/ron-app)** | A small offline phone app for tasks, exams and expenses. | HTML, CSS, JavaScript |
-| **[RON Study Space](https://github.com/Febronia404/ron-study-space)** | Practice questions for my college subjects, with the source of every question. | HTML, CSS, JavaScript |
 | **[Sun-side microbus](https://github.com/Febronia404/sun-side-microbus)** | A page that works out which side of the microbus is out of the sun. | HTML, JavaScript, OpenStreetMap |
 | **[Weather app](https://github.com/Febronia404/weather-app)** | A Windows weather app in C++ and Qt. | C++ / Qt, Open-Meteo |
 | **[Network Attack Detection](https://github.com/Febronia404/machine-learning)** | A team project for my ML course: flags network flows from CIC-IDS2017 as normal or attack, comparing three models, with the best one served in a small app. | Python, scikit-learn, Streamlit |
@@ -29,3 +28,4 @@ Most of what's below started with a problem in my own day: something taking long
 
 - Email: [febroniamarco83@gmail.com](mailto:febroniamarco83@gmail.com)
 - Phone: [01507050811](tel:+201507050811)
+
