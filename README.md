@@ -37,43 +37,43 @@ Everything below is coursework, competition work or a tool of my own. Where a pr
 
 <img src="assets/h-quest-log.svg" width="100%" alt="Stage 02 - Quest log" />
 
-### ◆ XO · tic-tac-toe
+<a href="https://github.com/Febronia404/XO"><img src="https://img.shields.io/badge/%E2%97%86_XO_%C2%B7_tic--tac--toe-C14A72?style=for-the-badge" alt="XO - tic-tac-toe" /></a>
 
-**[github.com/Febronia404/XO](https://github.com/Febronia404/XO)**
+<a href="https://github.com/Febronia404/XO"><img src="https://img.shields.io/badge/github.com%2FFebronia404%2FXO-C14A72?style=flat-square&logo=github&logoColor=white" alt="github.com/Febronia404/XO" /></a>
 
 A tic-tac-toe game in C++ and Qt with three computer difficulties: random, medium and minimax. Every player sits behind one abstract `Player` class, and each difficulty is its own Strategy, so the game can swap a brain without knowing which one it is playing.
 
 `C++` `Qt` `OOP` `Strategy pattern` `minimax`
 
-### ◆ Weather app
+<a href="https://github.com/Febronia404/weather-app-qt"><img src="https://img.shields.io/badge/%E2%97%86_Weather_app-C14A72?style=for-the-badge" alt="Weather app" /></a>
 
-**[github.com/Febronia404/weather-app-qt](https://github.com/Febronia404/weather-app-qt)**
+<a href="https://github.com/Febronia404/weather-app-qt"><img src="https://img.shields.io/badge/github.com%2FFebronia404%2Fweather--app--qt-C14A72?style=flat-square&logo=github&logoColor=white" alt="github.com/Febronia404/weather-app-qt" /></a>
 
 A Windows weather app in C++ and Qt: city search, current conditions, and a 5-day and hourly forecast, all on the Open-Meteo API.
 
 `C++` `Qt` `Open-Meteo` `CMake`
 
-### Other quests
+<img src="https://img.shields.io/badge/OTHER_QUESTS-C14A72?style=for-the-badge" alt="Other quests" />
 
 | Project | What it is | Built with |
 |:--|:--|:--|
-| **[RON](https://github.com/Febronia404/ron-app)** | A small offline phone app for tasks, exams and expenses. | HTML, CSS, JavaScript |
-| **[RON Study Space](https://github.com/Febronia404/ron-study-space)** | Practice questions for my college subjects, with the source of every question. | HTML, CSS, JavaScript |
-| **[Sun-side microbus](https://github.com/Febronia404/sun-side-microbus)** | A page that works out which side of the microbus is out of the sun. | HTML, JavaScript, OpenStreetMap |
-| **[Wi-Fi object sensing](https://github.com/Febronia404/wifi-object-sensing)** | ESP32 Wi-Fi sensing that tells an empty room from a person standing still or moving, tested in places it hadn't seen. | ESP32, Python, scikit-learn |
-| **[Network Attack Detection](https://github.com/Febronia404/machine-learning)** | Team project for my ML course: flags network flows from CIC-IDS2017 as normal or attack, comparing three models, with the best one served in a small app. | Python, scikit-learn, Streamlit |
+| <a href="https://github.com/Febronia404/ron-app"><img src="https://img.shields.io/badge/RON-C14A72?style=flat-square" alt="RON" /></a> | A small offline phone app for tasks, exams and expenses. | HTML, CSS, JavaScript |
+| <a href="https://github.com/Febronia404/ron-study-space"><img src="https://img.shields.io/badge/RON_Study_Space-C14A72?style=flat-square" alt="RON Study Space" /></a> | Practice questions for my college subjects, with the source of every question. | HTML, CSS, JavaScript |
+| <a href="https://github.com/Febronia404/sun-side-microbus"><img src="https://img.shields.io/badge/Sun--side_microbus-C14A72?style=flat-square" alt="Sun-side microbus" /></a> | A page that works out which side of the microbus is out of the sun. | HTML, JavaScript, OpenStreetMap |
+| <a href="https://github.com/Febronia404/wifi-object-sensing"><img src="https://img.shields.io/badge/Wi--Fi_object_sensing-C14A72?style=flat-square" alt="Wi-Fi object sensing" /></a> | ESP32 Wi-Fi sensing that tells an empty room from a person standing still or moving, tested in places it hadn't seen. | ESP32, Python, scikit-learn |
+| <a href="https://github.com/Febronia404/machine-learning"><img src="https://img.shields.io/badge/Network_Attack_Detection-C14A72?style=flat-square" alt="Network Attack Detection" /></a> | Team project for my ML course: flags network flows from CIC-IDS2017 as normal or attack, comparing three models, with the best one served in a small app. | Python, scikit-learn, Streamlit |
 
 <img src="assets/h-inventory.svg" width="100%" alt="Stage 03 - Inventory" />
 
-**Languages**
+<img src="https://img.shields.io/badge/LANGUAGES-C14A72?style=flat-square" alt="Languages" />
 
 ![C++](https://img.shields.io/badge/C%2B%2B-E7548A?style=flat-square&logo=cplusplus&logoColor=white) ![Python](https://img.shields.io/badge/Python-E7548A?style=flat-square&logo=python&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-E7548A?style=flat-square&logo=javascript&logoColor=white) ![HTML & CSS](https://img.shields.io/badge/HTML_%26_CSS-E7548A?style=flat-square&logo=html5&logoColor=white)
 
-**Tools**
+<img src="https://img.shields.io/badge/TOOLS-C14A72?style=flat-square" alt="Tools" />
 
 ![Git](https://img.shields.io/badge/Git-7A2545?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-7A2545?style=flat-square&logo=github&logoColor=white) ![Qt](https://img.shields.io/badge/Qt-7A2545?style=flat-square&logo=qt&logoColor=white) ![VS Code](https://img.shields.io/badge/VS_Code-7A2545?style=flat-square&logo=visualstudiocode&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-7A2545?style=flat-square&logo=jupyter&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-7A2545?style=flat-square&logo=streamlit&logoColor=white)
 
-**Hardware**
+<img src="https://img.shields.io/badge/HARDWARE-C14A72?style=flat-square" alt="Hardware" />
 
 ![ESP32](https://img.shields.io/badge/ESP32-C14A72?style=flat-square) ![Arduino](https://img.shields.io/badge/Arduino-C14A72?style=flat-square&logo=arduino&logoColor=white) ![Sensors](https://img.shields.io/badge/Sensors-C14A72?style=flat-square) ![Motor control](https://img.shields.io/badge/Motor_control-C14A72?style=flat-square)
 
@@ -98,7 +98,9 @@ Not everything is a repo. Off GitHub I build robots:
 
 <div align="center">
 
-**Thanks for playing.** Want to talk about a project, an internship or a robotics build? My inbox is open.
+<img src="https://img.shields.io/badge/THANKS_FOR_PLAYING-C14A72?style=for-the-badge" alt="Thanks for playing" />
+
+Want to talk about a project, an internship or a robotics build? My inbox is open.
 
 <a href="mailto:febroniamarco83@gmail.com"><img src="https://img.shields.io/badge/SAY_HI-C14A72?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Say hi" /></a>
 
