@@ -1,24 +1,3 @@
-<div align="center">
-
-<img src="assets/hero.svg" width="100%" alt="Febronia Marco - AI student, year 2, Kafrelsheikh University. Machine learning, computer vision, C++ and Qt." />
-
-<img src="assets/portrait-ring.svg" width="168" alt="Febronia Marco" />
-
-<a href="https://github.com/Febronia404"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=16&amp;pause=900&amp;color=FF4F9A&amp;center=true&amp;vCenter=true&amp;width=1000&amp;height=40&amp;lines=AI+student%2C+year+2+at+Kafrelsheikh+University;Machine+learning+%C2%B7+computer+vision+%C2%B7+C%2B%2B%2FQt;I+build+small+tools+for+myself;I%27d+rather+understand+how+it+works+than+copy+it" alt="AI student, year 2 at Kafrelsheikh University" /></a>
-
-<p>
-  <a href="https://febronia404.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-C14A72?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/febronia-marco-688961381"><img src="https://img.shields.io/badge/LINKEDIN-C14A72?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:febroniamarco83@gmail.com"><img src="https://img.shields.io/badge/EMAIL-C14A72?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
-  <a href="https://github.com/Febronia404"><img src="https://img.shields.io/badge/GITHUB-C14A72?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
-</p>
-
-</div>
-
-<img src="assets/divider.svg" width="100%" alt="" />
-
-I'm Febronia, a second-year AI student at Kafrelsheikh University in Egypt. I work on machine learning and computer vision, and I build C++/Qt desktop apps and small web tools when something in my day needs one.
-
 <img src="assets/h-game.svg" width="100%" alt="Stage 01 - Mini game" />
 
 <div align="center">
@@ -30,6 +9,29 @@ I'm Febronia, a second-year AI student at Kafrelsheikh University in Egypt. I wo
 **FEBRONIA RUN** · a tiny browser runner made for this page. Jump the X and O tiles with space, an arrow key or a tap; the score climbs and the tiles get faster. One HTML file, no libraries.
 
 </div>
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<table>
+  <tr>
+    <td width="44%" align="center" valign="middle">
+      <img src="assets/portrait-ring.svg" width="100%" alt="Febronia Marco" />
+    </td>
+    <td width="56%" align="left" valign="middle">
+      <h3>FEBRONIA MARCO</h3>
+      <p>AI student · year 2 · Kafrelsheikh University</p>
+      <a href="https://github.com/Febronia404"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=16&amp;pause=900&amp;color=FF4F9A&amp;center=false&amp;vCenter=true&amp;width=470&amp;height=40&amp;lines=AI+student%2C+year+2+at+Kafrelsheikh+University;Machine+learning+%C2%B7+computer+vision+%C2%B7+C%2B%2B%2FQt;I+build+small+tools+for+myself;I%27d+rather+understand+how+it+works+than+copy+it" width="100%" alt="AI student, year 2 at Kafrelsheikh University" /></a>
+      <p>
+        <a href="https://febronia404.github.io/portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-C14A72?style=for-the-badge&amp;logo=googlechrome&amp;logoColor=white" alt="Portfolio" /></a><br />
+        <a href="https://www.linkedin.com/in/febronia-marco-688961381"><img src="https://img.shields.io/badge/LINKEDIN-C14A72?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a><br />
+        <a href="mailto:febroniamarco83@gmail.com"><img src="https://img.shields.io/badge/EMAIL-C14A72?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a><br />
+        <a href="https://github.com/Febronia404"><img src="https://img.shields.io/badge/GITHUB-C14A72?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
+      </p>
+    </td>
+  </tr>
+</table>
+
+I'm Febronia, a second-year AI student at Kafrelsheikh University in Egypt. I work on machine learning and computer vision, and I build C++/Qt desktop apps and small web tools when something in my day needs one.
 
 Everything below is coursework, competition work or a tool of my own. Where a project had a team, it says so.
 
