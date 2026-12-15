@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="58" viewBox="0 0 1280 58" role="img" aria-label="QUEST LOG">
+  <defs>
+    <linearGradient id="rule" gradientUnits="userSpaceOnUse" x1="170" y1="0" x2="1280" y2="0">
+      <stop offset="0" stop-color="#FF4F9A" stop-opacity="0.75"/>
+      <stop offset="1" stop-color="#FF4F9A" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: 0.35 } }
+      .dot { animation: pulse 2.6s ease-in-out infinite; }
+    </style>
+  </defs>
+  <rect x="0" y="20" width="14" height="14" fill="#FF4F9A" transform="rotate(45 7 27)"/>
+  <text x="36" y="35" fill="#E7548A" font-size="16" letter-spacing="4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">STAGE 02</text>
+  <text x="152" y="35" fill="#FF4F9A" font-size="23" letter-spacing="5" font-weight="700" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">QUEST LOG</text>
+  <rect class="dot" x="361" y="22" width="10" height="10" fill="#FF8FC0"/>
+  <line x1="383" y1="27" x2="1280" y2="27" stroke="url(#rule)" stroke-width="2"/>
+</svg>
